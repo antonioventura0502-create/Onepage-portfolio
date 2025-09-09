@@ -1,0 +1,213 @@
+/* 🌑 Variabili per dark mode */
+:root {
+  --bg: #121212;
+  --text: #e5e5e5;
+  --primary: #6366f1;
+  --accent: red;
+  --radius: 12px;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+}
+
+/* 🔤 Base */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  font-size: 1.1rem;
+}
+
+/* 📌 Navbar */
+header {
+  position: sticky;
+  top: 100;
+  background-color: #1e1e1e;
+  box-shadow: var(--shadow);
+  z-index: 10000000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+}
+
+#menuBtn {
+  display: none;
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  color: var(--text);
+}
+
+/* 🦸 Hero */
+.hero {
+  background: linear-gradient(to right, #1f1f1f, #2a2a2a);
+  color: var(--text);
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h2 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.4rem;
+  margin-bottom: 30px;
+}
+.hero-img {
+  margin-top: 40px;
+  max-width: 320px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+
+.btn {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  padding: 12px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #4f46e5;
+}
+
+/* 📚 Sezioni */
+.section {
+  padding: 80px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.section h2 {
+  font-size: 2.4rem;
+  text-align: center;
+  margin-bottom: 40px;
+  color: var(--primary);
+}
+
+/* 🧱 Progetti */
+.cards {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.card {
+  background: #1e1e1e;
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card h3 {
+  margin-top: 0;
+  font-size: 1.3rem;
+  color: var(--primary);
+}
+
+.card p {
+  margin-bottom: 10px;
+}
+
+.tags {
+  display: block;
+  font-size: 0.9rem;
+  color: #9ca3af;
+}
+
+/* 📬 Form */
+form {
+  display: grid;
+  gap: 20px;
+}
+
+label {
+  font-weight: 600;
+  color: var(--text);
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #333;
+  border-radius: var(--radius);
+  font-size: 1rem;
+  background-color: #1a1a1a;
+  color: var(--text);
+}
+
+input:focus,
+textarea:focus {
+  outline: 2px solid var(--primary);
+  border-color: var(--primary);
+}
+
+/* 🧾 Footer */
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  font-size: 0.9rem;
+  color: #9ca3af;
+  background-color: #1a1a1a;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 10px;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  #menuBtn {
+    display: block;
+  }
+}
+

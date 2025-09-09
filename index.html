@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dev Student Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header con navigazione -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">🖥️ICT JUNIOR STUDENT🪞</h1>
+      <button id="menuBtn" aria-label="Apri menu">☰</button>
+      <ul class="nav-links" id="nav">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">Chi sono</a></li>
+        <li><a href="#projects">Progetti</a></li>
+        <li><a href="#contact">Contatti</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contenuto principale -->
+  <main>
+
+    <!-- Hero Section -->
+  <section id="home" class="hero">
+  <div class="hero-content">
+    <h2>👋 Benvenuto nel mio portfolio</h2>
+    <p>💻 Impara. 🎨 Crea. 🚀 Condividi.</p>
+    <a href="#projects" class="btn">Guarda i progetti</a>
+    <img src="https://copilot.microsoft.com/th/id/BCO.bb63abd0-3fdf-4dd2-b1b0-6d1af3bf16d3.png" alt="Programmatore al lavoro" class="hero-img" />
+  </div>
+</section>
+
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <h2> 🧑‍💻 Chi sono </h2>
+      <p>
+        Sono uno sviluppatore junior appassionato di web design e sviluppo front-end.<br>
+        Studio ogni giorno per migliorare le mie competenze e trasformare le idee in codice.<br>
+        Credo nella condivisione, nella curiosità e nella crescita continua.
+      </p>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <h2>I miei progetti🗃️</h2>
+      <ul class="cards">
+        <li class="card">
+          <h3>To-Do List</h3>
+          <p>App per gestire le attività quotidiane.</p>
+          <a href="https://github.com/devstudent/todo-list" target="_blank">GitHub</a>
+          <span class="tags">HTML • CSS • JS</span>
+        </li>
+        <li class="card">
+          <h3>Weather App</h3>
+          <p>Meteo in tempo reale per ogni città.</p>
+          <a href="https://github.com/devstudent/weather-app" target="_blank">GitHub</a>
+          <span class="tags">HTML • CSS • JS • API</span>
+        </li>
+        <li class="card">
+          <h3>Quote Generator</h3>
+          <p>Citazioni motivazionali casuali.</p>
+          <a href="https://github.com/devstudent/quote-generator" target="_blank">GitHub</a>
+          <span class="tags">HTML • CSS • JS</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <h2>🧳Contattami</h2>
+      <form id="contact-form">
+        <label for="nome">Nome*</label>
+        <input type="text" id="nome" name="nome" required />
+
+        <label for="email">Email*</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="messaggio">Messaggio</label>
+        <textarea id="messaggio" name="messaggio" rows="5" required></textarea>
+
+        <button type="submit" class="btn">Invia</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; Dev Student <span id="year"></span> 🛠️ Tutti i diritti riservati.</p>
+
+  </footer>
+
+  <!-- Script -->
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
+
+
+
+
